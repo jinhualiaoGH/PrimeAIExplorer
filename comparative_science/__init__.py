@@ -1,4 +1,21 @@
-﻿from .evidence import assess_evidence
+﻿from .architecture import PhaseJArchitectureContract
+from .freeze import (
+    PhaseJFreezeManifest,
+    build_phase_j_freeze_manifest,
+)
+from .observatory import (
+    ComparativeScienceObservatory,
+    ComparativeScienceObservatorySnapshot,
+)
+from .observatory_export import (
+    export_snapshot_json,
+    snapshot_json_bytes,
+)
+from .workflow import (
+    PhaseJWorkflowRecord,
+    PhaseJWorkflowValidator,
+)
+from .evidence import assess_evidence
 from .hypothesis_builder import (
     evidence_from_discovery,
     hypotheses_from_discovery,
@@ -121,7 +138,16 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-                                                                                                                                                                                                                                                                                    "hypotheses_from_discovery",
+                                                                                                                                                                                                                                                                                                                        "snapshot_json_bytes",
+"export_snapshot_json",
+"build_phase_j_freeze_manifest",
+"PhaseJWorkflowValidator",
+"PhaseJWorkflowRecord",
+"PhaseJFreezeManifest",
+"PhaseJArchitectureContract",
+"ComparativeScienceObservatorySnapshot",
+"ComparativeScienceObservatory",
+"hypotheses_from_discovery",
 "evidence_from_discovery",
 "assess_evidence",
 "ScientificHypothesisEngine",
