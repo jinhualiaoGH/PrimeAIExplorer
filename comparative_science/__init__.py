@@ -1,3 +1,15 @@
+﻿from .cohorts import (
+    ModelCohort,
+    cohort_from_targets,
+)
+from .matrix import (
+    ComparisonPair,
+    ExperimentalCell,
+    ExperimentalMatrix,
+    ExperimentalMatrixBuilder,
+    MatrixCoordinate,
+)
+from .matrix_manifest import ExperimentalMatrixManifest
 from .contracts import (
     ComparisonMode,
     ComparisonPolicy,
@@ -17,7 +29,15 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-    "ComparisonMode",
+                                    "cohort_from_targets",
+"ModelCohort",
+"MatrixCoordinate",
+"ExperimentalMatrixManifest",
+"ExperimentalMatrixBuilder",
+"ExperimentalMatrix",
+"ExperimentalCell",
+"ComparisonPair",
+"ComparisonMode",
     "ComparisonPolicy",
     "ComparativeStudyDefinition",
     "ComparativeStudyRegistry",
