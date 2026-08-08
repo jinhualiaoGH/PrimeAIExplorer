@@ -1,4 +1,22 @@
-﻿from .discovery_contracts import (
+﻿from .evidence import assess_evidence
+from .hypothesis_builder import (
+    evidence_from_discovery,
+    hypotheses_from_discovery,
+)
+from .hypothesis_contracts import (
+    EvidenceAssessment,
+    EvidencePolarity,
+    EvidenceRecord,
+    HypothesisKind,
+    HypothesisStatus,
+    ScientificHypothesis,
+)
+from .hypothesis_engine import (
+    HypothesisEvidenceBundle,
+    ScientificEvidenceReport,
+    ScientificHypothesisEngine,
+)
+from .discovery_contracts import (
     AnomalyRecord,
     BehavioralCluster,
     BehavioralFeatureVector,
@@ -103,7 +121,19 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-                                                                                                                                                                                                                                    "score_anomalies",
+                                                                                                                                                                                                                                                                                    "hypotheses_from_discovery",
+"evidence_from_discovery",
+"assess_evidence",
+"ScientificHypothesisEngine",
+"ScientificHypothesis",
+"ScientificEvidenceReport",
+"HypothesisStatus",
+"HypothesisKind",
+"HypothesisEvidenceBundle",
+"EvidenceRecord",
+"EvidencePolarity",
+"EvidenceAssessment",
+"score_anomalies",
 "normalize_feature_vectors",
 "euclidean_distance",
 "detect_regime_transitions",
