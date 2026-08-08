@@ -1,4 +1,19 @@
-﻿from .cohorts import (
+﻿from .comparisons import (
+    PairwiseMetricComparison,
+    PairwiseOutcome,
+    compare_means,
+)
+from .observations import CellMetricObservation
+from .statistics import (
+    DescriptiveSummary,
+    TargetMetricSummary,
+    summarize,
+)
+from .statistics_engine import (
+    ComparativeStatisticsEngine,
+    ComparativeStatisticsReport,
+)
+from .cohorts import (
     ModelCohort,
     cohort_from_targets,
 )
@@ -29,7 +44,16 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-                                    "cohort_from_targets",
+                                                                        "summarize",
+"compare_means",
+"TargetMetricSummary",
+"PairwiseOutcome",
+"PairwiseMetricComparison",
+"DescriptiveSummary",
+"ComparativeStatisticsReport",
+"ComparativeStatisticsEngine",
+"CellMetricObservation",
+"cohort_from_targets",
 "ModelCohort",
 "MatrixCoordinate",
 "ExperimentalMatrixManifest",
