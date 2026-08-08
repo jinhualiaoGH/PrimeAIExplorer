@@ -1,4 +1,22 @@
-﻿from .pareto import (
+﻿from .discovery_contracts import (
+    AnomalyRecord,
+    BehavioralCluster,
+    BehavioralFeatureVector,
+    DiscoveryPolicy,
+    RegimeTransition,
+)
+from .discovery_engine import (
+    BehavioralDiscoveryEngine,
+    BehavioralDiscoveryReport,
+)
+from .discovery_math import (
+    build_behavioral_clusters,
+    euclidean_distance,
+    normalize_feature_vectors,
+    score_anomalies,
+)
+from .regime import detect_regime_transitions
+from .pareto import (
     DominanceRelation,
     ParetoFront,
     build_pareto_front,
@@ -85,7 +103,19 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-                                                                                                                                                                                    "dominance_relation",
+                                                                                                                                                                                                                                    "score_anomalies",
+"normalize_feature_vectors",
+"euclidean_distance",
+"detect_regime_transitions",
+"build_behavioral_clusters",
+"RegimeTransition",
+"DiscoveryPolicy",
+"BehavioralFeatureVector",
+"BehavioralDiscoveryReport",
+"BehavioralDiscoveryEngine",
+"BehavioralCluster",
+"AnomalyRecord",
+"dominance_relation",
 "build_pareto_front",
 "RankingPolicy",
 "RankingMethod",
