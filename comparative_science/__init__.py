@@ -1,4 +1,28 @@
-﻿from .comparisons import (
+﻿from .effects import (
+    EffectSize,
+    classify_standardized_effect,
+    cohens_d,
+    paired_standardized_mean_difference,
+)
+from .hypothesis import (
+    HypothesisTestResult,
+    holm_bonferroni,
+    paired_z_approximation,
+    welch_z_approximation,
+)
+from .inference_engine import (
+    InferenceReport,
+    PairwiseInference,
+    StatisticalInferenceEngine,
+    TargetMetricInference,
+)
+from .uncertainty import (
+    BootstrapSummary,
+    ConfidenceInterval,
+    bootstrap_mean,
+    deterministic_seed,
+)
+from .comparisons import (
     PairwiseMetricComparison,
     PairwiseOutcome,
     compare_means,
@@ -44,7 +68,23 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-                                                                        "summarize",
+                                                                                                                                        "welch_z_approximation",
+"paired_z_approximation",
+"paired_standardized_mean_difference",
+"holm_bonferroni",
+"deterministic_seed",
+"cohens_d",
+"classify_standardized_effect",
+"bootstrap_mean",
+"TargetMetricInference",
+"StatisticalInferenceEngine",
+"PairwiseInference",
+"InferenceReport",
+"HypothesisTestResult",
+"EffectSize",
+"ConfidenceInterval",
+"BootstrapSummary",
+"summarize",
 "compare_means",
 "TargetMetricSummary",
 "PairwiseOutcome",
