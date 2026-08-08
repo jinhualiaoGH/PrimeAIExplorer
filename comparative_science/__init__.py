@@ -1,4 +1,21 @@
-﻿from .effects import (
+﻿from .pareto import (
+    DominanceRelation,
+    ParetoFront,
+    build_pareto_front,
+    dominance_relation,
+)
+from .ranking_contracts import (
+    MetricRankEntry,
+    MetricRanking,
+    RankingMethod,
+    RankingPolicy,
+)
+from .ranking_engine import (
+    BehavioralRankingEngine,
+    BehavioralRankingReport,
+    ModelRankingProfile,
+)
+from .effects import (
     EffectSize,
     classify_standardized_effect,
     cohens_d,
@@ -68,7 +85,18 @@ from .identity import (
 from .registry import ComparativeStudyRegistry
 
 __all__ = [
-                                                                                                                                        "welch_z_approximation",
+                                                                                                                                                                                    "dominance_relation",
+"build_pareto_front",
+"RankingPolicy",
+"RankingMethod",
+"ParetoFront",
+"ModelRankingProfile",
+"MetricRanking",
+"MetricRankEntry",
+"DominanceRelation",
+"BehavioralRankingReport",
+"BehavioralRankingEngine",
+"welch_z_approximation",
 "paired_z_approximation",
 "paired_standardized_mean_difference",
 "holm_bonferroni",
