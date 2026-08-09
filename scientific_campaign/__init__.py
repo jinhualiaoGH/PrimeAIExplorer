@@ -1,4 +1,14 @@
-﻿from .observation_adapter import (
+from .j7_adapter import FrozenJ7HypothesisEvidenceStage
+from .analysis_identity import canonical_observation_batch_sha256
+from .analysis_contracts import (
+    CampaignComparativeAnalysisResult,
+    ComparativeAnalysisPolicy,
+    HypothesisEvidenceStageResult,
+)
+from .analysis_pipeline import AutomatedComparativeAnalysisPipeline
+from .analysis_stage import CallableHypothesisEvidenceStage, HypothesisEvidenceStage
+from .analysis_validation import validate_k6_input_provenance, validate_k6_report_chain
+from .observation_adapter import (
     CampaignObservationAdapter,
     CampaignObservationBatch,
 )
@@ -63,7 +73,17 @@ from .identity import campaign_run_namespace, campaign_sha256, canonical_json_by
 from .planning import CampaignPlan, CampaignRunCell, ScientificCampaignPlanner
 
 __all__ = [
-                                                                                                                                                        "validate_k5_provenance",
+    "FrozenJ7HypothesisEvidenceStage",
+    "canonical_observation_batch_sha256",
+                                                                                                                                                                                        "validate_k6_report_chain",
+"validate_k6_input_provenance",
+"HypothesisEvidenceStageResult",
+"HypothesisEvidenceStage",
+"ComparativeAnalysisPolicy",
+"CallableHypothesisEvidenceStage",
+"CampaignComparativeAnalysisResult",
+"AutomatedComparativeAnalysisPipeline",
+"validate_k5_provenance",
 "ObservationMetricValue",
 "ObservationAdaptationRecord",
 "CampaignObservationBatch",
