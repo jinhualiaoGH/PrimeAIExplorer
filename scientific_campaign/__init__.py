@@ -1,4 +1,13 @@
-﻿from .checkpoint_backend import (
+﻿from .observation_adapter import (
+    CampaignObservationAdapter,
+    CampaignObservationBatch,
+)
+from .observation_contracts import (
+    ObservationAdaptationRecord,
+    ObservationMetricValue,
+)
+from .observation_validation import validate_k5_provenance
+from .checkpoint_backend import (
     CampaignStateBackend,
     InMemoryCampaignStateBackend,
 )
@@ -54,7 +63,12 @@ from .identity import campaign_run_namespace, campaign_sha256, canonical_json_by
 from .planning import CampaignPlan, CampaignRunCell, ScientificCampaignPlanner
 
 __all__ = [
-                                                                                                                                    "state_json_bytes",
+                                                                                                                                                        "validate_k5_provenance",
+"ObservationMetricValue",
+"ObservationAdaptationRecord",
+"CampaignObservationBatch",
+"CampaignObservationAdapter",
+"state_json_bytes",
 "state_from_json_bytes",
 "state_from_execution_report",
 "partial_state",
