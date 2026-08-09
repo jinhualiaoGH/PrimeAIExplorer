@@ -1,4 +1,16 @@
-﻿from .portfolio_contracts import (
+﻿from .portfolio_scheduler import BudgetAwarePortfolioScheduler
+from .scheduling_contracts import (
+    CampaignCostEstimate,
+    PortfolioSchedulingBudget,
+    PortfolioSchedule,
+    PortfolioScheduleEntry,
+    ScheduleDecision,
+)
+from .scheduling_validation import (
+    validate_cost_estimates,
+    validate_schedule_against_program,
+)
+from .portfolio_contracts import (
     CampaignDependency,
     CampaignPortfolioGraph,
     ObjectiveCampaignBinding,
@@ -23,7 +35,15 @@ from .contracts import (
 )
 
 __all__ = [
-                                                "ResearchPortfolioPlanner",
+                                                                            "validate_schedule_against_program",
+"validate_cost_estimates",
+"ScheduleDecision",
+"PortfolioScheduleEntry",
+"PortfolioSchedulingBudget",
+"PortfolioSchedule",
+"CampaignCostEstimate",
+"BudgetAwarePortfolioScheduler",
+"ResearchPortfolioPlanner",
 "ResearchPortfolioPlan",
 "PortfolioPlanItem",
 "PortfolioPlanDependency",
