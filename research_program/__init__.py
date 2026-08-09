@@ -1,4 +1,14 @@
-﻿from .portfolio_scheduler import BudgetAwarePortfolioScheduler
+﻿from .autonomous_selector import AutonomousCampaignSelector
+from .decision_contracts import (
+    CampaignDecisionSignal,
+    CampaignPriorityScore,
+    CampaignSelectionDecision,
+    CampaignSelectionPolicy,
+    CampaignSelectionRecord,
+    CampaignSelectionResult,
+)
+from .decision_validation import validate_selection_inputs
+from .portfolio_scheduler import BudgetAwarePortfolioScheduler
 from .scheduling_contracts import (
     CampaignCostEstimate,
     PortfolioSchedulingBudget,
@@ -35,7 +45,15 @@ from .contracts import (
 )
 
 __all__ = [
-                                                                            "validate_schedule_against_program",
+                                                                                                            "validate_selection_inputs",
+"CampaignSelectionResult",
+"CampaignSelectionRecord",
+"CampaignSelectionPolicy",
+"CampaignSelectionDecision",
+"CampaignPriorityScore",
+"CampaignDecisionSignal",
+"AutonomousCampaignSelector",
+"validate_schedule_against_program",
 "validate_cost_estimates",
 "ScheduleDecision",
 "PortfolioScheduleEntry",
