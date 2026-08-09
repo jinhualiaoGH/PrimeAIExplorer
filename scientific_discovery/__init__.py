@@ -1,4 +1,22 @@
-﻿from .hypothesis_contracts import (
+﻿from .experiment_contracts import (
+    ExperimentalControl,
+    ExperimentalControlKind,
+    ExperimentalFactor,
+    ExperimentalFactorRole,
+    ExperimentalMeasurement,
+    ExperimentDesignDecision,
+    ExperimentDesignEvaluation,
+    ExperimentDesignPolicy,
+    ExperimentDesignResult,
+    ExperimentResourceEstimate,
+    HypothesisDiscriminationTarget,
+    MeasurementDirection,
+    ScientificExperimentDesign,
+)
+from .experiment_design import AutomatedExperimentDesigner
+from .experiment_evaluation import ExperimentDesignEvaluator
+from .experiment_validation import validate_experiment_design_inputs
+from .hypothesis_contracts import (
     HypothesisCompetitionDecision,
     HypothesisCompetitionPolicy,
     HypothesisCompetitionResult,
@@ -49,7 +67,23 @@ from .validation import (
 )
 
 __all__ = [
-                                                                                                                    "validate_generation_inputs",
+                                                                                                                                                                                    "validate_experiment_design_inputs",
+"ExperimentDesignEvaluator",
+"AutomatedExperimentDesigner",
+"ScientificExperimentDesign",
+"MeasurementDirection",
+"HypothesisDiscriminationTarget",
+"ExperimentResourceEstimate",
+"ExperimentDesignResult",
+"ExperimentDesignPolicy",
+"ExperimentDesignEvaluation",
+"ExperimentDesignDecision",
+"ExperimentalMeasurement",
+"ExperimentalFactorRole",
+"ExperimentalFactor",
+"ExperimentalControlKind",
+"ExperimentalControl",
+"validate_generation_inputs",
 "validate_competition_inputs",
 "ScientificHypothesisCompetitor",
 "AutomatedHypothesisGenerator",
