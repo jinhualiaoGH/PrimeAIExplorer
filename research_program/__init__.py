@@ -1,4 +1,12 @@
-﻿from .adaptive_replanner import AdaptivePortfolioReplanner
+﻿from .cycle_orchestrator import AutonomousResearchCycleOrchestrator
+from .cycle_contracts import (
+    AutonomousResearchCycleResult,
+    ResearchCyclePolicy,
+    ResearchCycleRecord,
+    ResearchCycleTermination,
+)
+from .cycle_validation import validate_cycle_inputs
+from .adaptive_replanner import AdaptivePortfolioReplanner
 from .replanning_contracts import (
     AdaptivePortfolioRevision,
     PortfolioReplanRecord,
@@ -62,7 +70,13 @@ from .contracts import (
 )
 
 __all__ = [
-                                                                                                                                                                "validate_replanning_inputs",
+                                                                                                                                                                                        "validate_cycle_inputs",
+"ResearchCycleTermination",
+"ResearchCycleRecord",
+"ResearchCyclePolicy",
+"AutonomousResearchCycleResult",
+"AutonomousResearchCycleOrchestrator",
+"validate_replanning_inputs",
 "ReplanDecision",
 "PortfolioReplanningPolicy",
 "PortfolioReplanRecord",
