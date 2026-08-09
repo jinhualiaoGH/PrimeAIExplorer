@@ -1,4 +1,16 @@
-﻿from .provenance_contracts import (
+﻿from .integration_contracts import (
+    AutonomousDiscoveryCycleResult,
+    ScientificDiscoveryArchitectureSnapshot,
+    ScientificDiscoveryStage,
+    ScientificDiscoveryStageRef,
+)
+from .integration_engine import AutonomousScientificDiscoveryIntegrator
+from .integration_validation import validate_m8_architecture
+from .architecture_freeze import (
+    ScientificDiscoveryArchitectureFreezer,
+    ScientificDiscoveryFreezeManifest,
+)
+from .provenance_contracts import (
     DiscoveryArtifactKind,
     LineageRelation,
     ProvenanceQueryResult,
@@ -100,7 +112,15 @@ from .validation import (
 )
 
 __all__ = [
-                                                                                                                                                                                                                                                                                "validate_provenance_graph",
+                                                                                                                                                                                                                                                                                                                "ScientificDiscoveryFreezeManifest",
+"ScientificDiscoveryArchitectureFreezer",
+"validate_m8_architecture",
+"AutonomousScientificDiscoveryIntegrator",
+"ScientificDiscoveryStageRef",
+"ScientificDiscoveryStage",
+"ScientificDiscoveryArchitectureSnapshot",
+"AutonomousDiscoveryCycleResult",
+"validate_provenance_graph",
 "ScientificDiscoveryProvenanceQueryEngine",
 "ScientificDiscoveryProvenanceGraphBuilder",
 "ScientificLineageNode",
