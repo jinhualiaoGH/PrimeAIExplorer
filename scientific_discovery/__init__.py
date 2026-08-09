@@ -1,4 +1,23 @@
-﻿from .evaluation_contracts import (
+﻿from .hypothesis_contracts import (
+    HypothesisCompetitionDecision,
+    HypothesisCompetitionPolicy,
+    HypothesisCompetitionResult,
+    HypothesisEvaluationRecord,
+    HypothesisEvidenceLink,
+    HypothesisExpectedRelation,
+    HypothesisGenerationPolicy,
+    HypothesisGenerationResult,
+    HypothesisPrediction,
+    ScientificHypothesis,
+    ScientificHypothesisKind,
+)
+from .hypothesis_generation import AutomatedHypothesisGenerator
+from .hypothesis_competition import ScientificHypothesisCompetitor
+from .hypothesis_validation import (
+    validate_competition_inputs,
+    validate_generation_inputs,
+)
+from .evaluation_contracts import (
     CandidateEvaluationDecision,
     CandidateEvaluationPolicy,
     CandidateEvaluationRecord,
@@ -30,7 +49,22 @@ from .validation import (
 )
 
 __all__ = [
-                                                        "validate_evaluation_input",
+                                                                                                                    "validate_generation_inputs",
+"validate_competition_inputs",
+"ScientificHypothesisCompetitor",
+"AutomatedHypothesisGenerator",
+"ScientificHypothesisKind",
+"ScientificHypothesis",
+"HypothesisPrediction",
+"HypothesisGenerationResult",
+"HypothesisGenerationPolicy",
+"HypothesisExpectedRelation",
+"HypothesisEvidenceLink",
+"HypothesisEvaluationRecord",
+"HypothesisCompetitionResult",
+"HypothesisCompetitionPolicy",
+"HypothesisCompetitionDecision",
+"validate_evaluation_input",
 "ScientificDiscoveryCandidateEvaluator",
 "CandidateRankingResult",
 "CandidateEvaluationRecord",
