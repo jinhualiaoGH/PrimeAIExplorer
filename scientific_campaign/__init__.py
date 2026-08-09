@@ -1,4 +1,27 @@
-﻿from .coordinator import AutomatedExecutionCoordinator
+﻿from .checkpoint_backend import (
+    CampaignStateBackend,
+    InMemoryCampaignStateBackend,
+)
+from .resume import (
+    CampaignResumePlanner,
+    merge_resumed_outcomes,
+)
+from .state_bridge import DurableCampaignStateBridge
+from .state_contracts import (
+    CampaignCheckpoint,
+    CampaignStateSnapshot,
+    CampaignStateStatus,
+    ResumePlan,
+)
+from .state_factory import (
+    partial_state,
+    state_from_execution_report,
+)
+from .state_serialization import (
+    state_from_json_bytes,
+    state_json_bytes,
+)
+from .coordinator import AutomatedExecutionCoordinator
 from .dispatch import (
     CallableWaveDispatcher,
     CampaignWaveDispatcher,
@@ -31,7 +54,20 @@ from .identity import campaign_run_namespace, campaign_sha256, canonical_json_by
 from .planning import CampaignPlan, CampaignRunCell, ScientificCampaignPlanner
 
 __all__ = [
-                                                                                "NodeExecutionOutcome",
+                                                                                                                                    "state_json_bytes",
+"state_from_json_bytes",
+"state_from_execution_report",
+"partial_state",
+"merge_resumed_outcomes",
+"ResumePlan",
+"InMemoryCampaignStateBackend",
+"DurableCampaignStateBridge",
+"CampaignStateStatus",
+"CampaignStateSnapshot",
+"CampaignStateBackend",
+"CampaignResumePlanner",
+"CampaignCheckpoint",
+"NodeExecutionOutcome",
 "ExecutionStatus",
 "ExecutionRequest",
 "DispatchResult",
