@@ -1,4 +1,16 @@
-﻿from .publication_artifacts import (
+﻿from .architecture_freeze import (
+    PHASE_K_REQUIRED_PUBLIC_SYMBOLS,
+    PHASE_K_REQUIRED_TAGS,
+    build_phase_k_architecture_manifest,
+    validate_phase_k_public_api,
+)
+from .integration_contracts import (
+    PhaseKArchitectureManifest,
+    PhaseKIntegrationResult,
+)
+from .integration_runner import PhaseKIntegrationRunner
+from .integration_validation import validate_k8_integration_chain
+from .publication_artifacts import (
     PublicationArtifact,
     ScientificPublicationBundle,
     build_publication_bundle,
@@ -83,7 +95,15 @@ from .identity import campaign_run_namespace, campaign_sha256, canonical_json_by
 from .planning import CampaignPlan, CampaignRunCell, ScientificCampaignPlanner
 
 __all__ = [
-                                    "validate_k7_result_chain",
+                                                                    "validate_phase_k_public_api",
+"validate_k8_integration_chain",
+"build_phase_k_architecture_manifest",
+"PhaseKIntegrationRunner",
+"PhaseKIntegrationResult",
+"PhaseKArchitectureManifest",
+"PHASE_K_REQUIRED_TAGS",
+"PHASE_K_REQUIRED_PUBLIC_SYMBOLS",
+"validate_k7_result_chain",
 "result_markdown_text",
 "result_json_bytes",
 "build_publication_bundle",
