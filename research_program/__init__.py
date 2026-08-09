@@ -1,4 +1,12 @@
-﻿from .evidence_feedback import EvidenceFeedbackEngine
+﻿from .adaptive_replanner import AdaptivePortfolioReplanner
+from .replanning_contracts import (
+    AdaptivePortfolioRevision,
+    PortfolioReplanRecord,
+    PortfolioReplanningPolicy,
+    ReplanDecision,
+)
+from .replanning_validation import validate_replanning_inputs
+from .evidence_feedback import EvidenceFeedbackEngine
 from .feedback_contracts import (
     CampaignEvidenceSummary,
     CampaignFeedbackRecord,
@@ -54,7 +62,13 @@ from .contracts import (
 )
 
 __all__ = [
-                                                                                                                                        "validate_feedback_inputs",
+                                                                                                                                                                "validate_replanning_inputs",
+"ReplanDecision",
+"PortfolioReplanningPolicy",
+"PortfolioReplanRecord",
+"AdaptivePortfolioRevision",
+"AdaptivePortfolioReplanner",
+"validate_feedback_inputs",
 "FeedbackUpdatePolicy",
 "EvidenceFeedbackResult",
 "EvidenceFeedbackEngine",
