@@ -1,4 +1,17 @@
-﻿from .graph_contracts import (
+﻿from .coordinator import AutomatedExecutionCoordinator
+from .dispatch import (
+    CallableWaveDispatcher,
+    CampaignWaveDispatcher,
+)
+from .execution_contracts import (
+    AttemptStatus,
+    DispatchResult,
+    ExecutionRequest,
+    ExecutionStatus,
+    NodeExecutionOutcome,
+)
+from .execution_report import CampaignExecutionReport
+from .graph_contracts import (
     CampaignDependency,
     CampaignRunNode,
     DependencyKind,
@@ -18,7 +31,16 @@ from .identity import campaign_run_namespace, campaign_sha256, canonical_json_by
 from .planning import CampaignPlan, CampaignRunCell, ScientificCampaignPlanner
 
 __all__ = [
-                                            "audit_materialization",
+                                                                                "NodeExecutionOutcome",
+"ExecutionStatus",
+"ExecutionRequest",
+"DispatchResult",
+"CampaignWaveDispatcher",
+"CampaignExecutionReport",
+"CallableWaveDispatcher",
+"AutomatedExecutionCoordinator",
+"AttemptStatus",
+"audit_materialization",
 "RuntimeBinding",
 "RunNodeKind",
 "MaterializationAudit",
