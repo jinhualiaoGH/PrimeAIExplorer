@@ -1,4 +1,12 @@
-﻿from .extraction_contracts import (
+﻿from .evaluation_contracts import (
+    CandidateEvaluationDecision,
+    CandidateEvaluationPolicy,
+    CandidateEvaluationRecord,
+    CandidateRankingResult,
+)
+from .evaluation_engine import ScientificDiscoveryCandidateEvaluator
+from .evaluation_validation import validate_evaluation_input
+from .extraction_contracts import (
     CandidateExtractionPolicy,
     CandidateExtractionRecord,
     CandidateExtractionResult,
@@ -22,7 +30,13 @@ from .validation import (
 )
 
 __all__ = [
-                                "validate_extraction_inputs",
+                                                        "validate_evaluation_input",
+"ScientificDiscoveryCandidateEvaluator",
+"CandidateRankingResult",
+"CandidateEvaluationRecord",
+"CandidateEvaluationPolicy",
+"CandidateEvaluationDecision",
+"validate_extraction_inputs",
 "ScientificDiscoveryCandidateExtractor",
 "ObservationRelation",
 "DiscoveryObservation",
