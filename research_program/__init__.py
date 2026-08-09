@@ -1,4 +1,10 @@
-﻿from .cycle_orchestrator import AutonomousResearchCycleOrchestrator
+﻿from .architecture_freeze import PhaseLArchitectureFreezer
+from .integration_contracts import ResearchProgramArchitectureSnapshot
+from .integration_validation import (
+    validate_cycle_lineage,
+    validate_phase_l_public_api,
+)
+from .cycle_orchestrator import AutonomousResearchCycleOrchestrator
 from .cycle_contracts import (
     AutonomousResearchCycleResult,
     ResearchCyclePolicy,
@@ -70,7 +76,11 @@ from .contracts import (
 )
 
 __all__ = [
-                                                                                                                                                                                        "validate_cycle_inputs",
+                                                                                                                                                                                                        "validate_phase_l_public_api",
+"validate_cycle_lineage",
+"ResearchProgramArchitectureSnapshot",
+"PhaseLArchitectureFreezer",
+"validate_cycle_inputs",
 "ResearchCycleTermination",
 "ResearchCycleRecord",
 "ResearchCyclePolicy",
