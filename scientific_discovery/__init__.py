@@ -1,4 +1,17 @@
-﻿from .execution_contracts_m6 import (
+﻿from .provenance_contracts import (
+    DiscoveryArtifactKind,
+    LineageRelation,
+    ProvenanceQueryResult,
+    ScientificDiscoveryProvenanceGraph,
+    ScientificLineageEdge,
+    ScientificLineageNode,
+)
+from .provenance_graph import (
+    ScientificDiscoveryProvenanceGraphBuilder,
+    ScientificDiscoveryProvenanceQueryEngine,
+)
+from .provenance_validation import validate_provenance_graph
+from .execution_contracts_m6 import (
     ExperimentExecutionPlan,
     ExperimentExecutionResult,
     ExperimentRunObservation,
@@ -87,7 +100,16 @@ from .validation import (
 )
 
 __all__ = [
-                                                                                                                                                                                                                                            "HypothesisEvolutionResult",
+                                                                                                                                                                                                                                                                                "validate_provenance_graph",
+"ScientificDiscoveryProvenanceQueryEngine",
+"ScientificDiscoveryProvenanceGraphBuilder",
+"ScientificLineageNode",
+"ScientificLineageEdge",
+"ScientificDiscoveryProvenanceGraph",
+"ProvenanceQueryResult",
+"LineageRelation",
+"DiscoveryArtifactKind",
+"HypothesisEvolutionResult",
 "HypothesisEvolutionRecord",
 "HypothesisEvolutionEngine",
 "HypothesisEvolutionDisposition",
