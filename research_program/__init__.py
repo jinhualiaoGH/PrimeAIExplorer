@@ -1,4 +1,13 @@
-﻿from .autonomous_selector import AutonomousCampaignSelector
+﻿from .evidence_feedback import EvidenceFeedbackEngine
+from .feedback_contracts import (
+    CampaignEvidenceSummary,
+    CampaignFeedbackRecord,
+    EvidenceDisposition,
+    EvidenceFeedbackResult,
+    FeedbackUpdatePolicy,
+)
+from .feedback_validation import validate_feedback_inputs
+from .autonomous_selector import AutonomousCampaignSelector
 from .decision_contracts import (
     CampaignDecisionSignal,
     CampaignPriorityScore,
@@ -45,7 +54,14 @@ from .contracts import (
 )
 
 __all__ = [
-                                                                                                            "validate_selection_inputs",
+                                                                                                                                        "validate_feedback_inputs",
+"FeedbackUpdatePolicy",
+"EvidenceFeedbackResult",
+"EvidenceFeedbackEngine",
+"EvidenceDisposition",
+"CampaignFeedbackRecord",
+"CampaignEvidenceSummary",
+"validate_selection_inputs",
 "CampaignSelectionResult",
 "CampaignSelectionRecord",
 "CampaignSelectionPolicy",
