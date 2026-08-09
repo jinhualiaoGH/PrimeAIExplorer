@@ -1,4 +1,17 @@
-﻿from .theory_formation_contracts import (
+﻿from .theory_competition_contracts import (
+    ConsistencyState,
+    TheoryCompetitionDisposition,
+    TheoryCompetitionPolicy,
+    TheoryCompetitionResult,
+    TheoryCompetitionScore,
+    TheoryConsistencyAssessment,
+)
+from .theory_competition_engine import TheoryCompetitionEngine
+from .theory_competition_validation import (
+    validate_n4_public_api,
+    validate_theory_competition_result,
+)
+from .theory_formation_contracts import (
     ExplanatoryClaim,
     ExplanatoryClaimKind,
     FormationStrategy,
@@ -48,7 +61,16 @@ from .validation import (
 )
 
 __all__ = [
-                                                                                    "validate_theory_formation_result",
+                                                                                                                        "validate_theory_competition_result",
+"validate_n4_public_api",
+"TheoryConsistencyAssessment",
+"TheoryCompetitionScore",
+"TheoryCompetitionResult",
+"TheoryCompetitionPolicy",
+"TheoryCompetitionEngine",
+"TheoryCompetitionDisposition",
+"ConsistencyState",
+"validate_theory_formation_result",
 "validate_n3_public_api",
 "TheoryFormationTrace",
 "TheoryFormationResult",
