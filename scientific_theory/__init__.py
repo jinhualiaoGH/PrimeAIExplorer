@@ -1,4 +1,18 @@
-﻿from .synthesis_contracts import (
+﻿from .theory_formation_contracts import (
+    ExplanatoryClaim,
+    ExplanatoryClaimKind,
+    FormationStrategy,
+    FormedTheoryCandidate,
+    TheoryFormationPolicy,
+    TheoryFormationResult,
+    TheoryFormationTrace,
+)
+from .theory_formation_engine import TheoryFormationEngine
+from .theory_formation_validation import (
+    validate_n3_public_api,
+    validate_theory_formation_result,
+)
+from .synthesis_contracts import (
     CrossDiscoveryKnowledgeSynthesis,
     CrossDiscoveryRelation,
     CrossDiscoveryRelationship,
@@ -34,7 +48,17 @@ from .validation import (
 )
 
 __all__ = [
-                                            "validate_n2_public_api",
+                                                                                    "validate_theory_formation_result",
+"validate_n3_public_api",
+"TheoryFormationTrace",
+"TheoryFormationResult",
+"TheoryFormationPolicy",
+"TheoryFormationEngine",
+"FormedTheoryCandidate",
+"FormationStrategy",
+"ExplanatoryClaimKind",
+"ExplanatoryClaim",
+"validate_n2_public_api",
 "validate_cross_discovery_synthesis",
 "SynthesisClusterKind",
 "SynthesisCluster",
