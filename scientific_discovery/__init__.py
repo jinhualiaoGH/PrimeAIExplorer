@@ -1,4 +1,24 @@
-﻿from .experiment_contracts import (
+﻿from .execution_contracts_m6 import (
+    ExperimentExecutionPlan,
+    ExperimentExecutionResult,
+    ExperimentRunObservation,
+    ExperimentRunResult,
+    ExperimentRunSpec,
+    ExperimentRunStatus,
+)
+from .execution_adapter_m6 import ScientificExperimentExecutionAdapter
+from .evidence_accumulation import (
+    AccumulatedHypothesisEvidence,
+    EvidenceAccumulationPolicy,
+    ScientificEvidenceAccumulator,
+)
+from .hypothesis_evolution import (
+    HypothesisEvolutionDisposition,
+    HypothesisEvolutionEngine,
+    HypothesisEvolutionRecord,
+    HypothesisEvolutionResult,
+)
+from .experiment_contracts import (
     ExperimentalControl,
     ExperimentalControlKind,
     ExperimentalFactor,
@@ -67,7 +87,21 @@ from .validation import (
 )
 
 __all__ = [
-                                                                                                                                                                                    "validate_experiment_design_inputs",
+                                                                                                                                                                                                                                            "HypothesisEvolutionResult",
+"HypothesisEvolutionRecord",
+"HypothesisEvolutionEngine",
+"HypothesisEvolutionDisposition",
+"ScientificEvidenceAccumulator",
+"EvidenceAccumulationPolicy",
+"AccumulatedHypothesisEvidence",
+"ScientificExperimentExecutionAdapter",
+"ExperimentRunStatus",
+"ExperimentRunSpec",
+"ExperimentRunResult",
+"ExperimentRunObservation",
+"ExperimentExecutionResult",
+"ExperimentExecutionPlan",
+"validate_experiment_design_inputs",
 "ExperimentDesignEvaluator",
 "AutomatedExperimentDesigner",
 "ScientificExperimentDesign",
