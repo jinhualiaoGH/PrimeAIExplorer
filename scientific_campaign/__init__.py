@@ -1,3 +1,13 @@
+﻿from .publication_artifacts import (
+    PublicationArtifact,
+    ScientificPublicationBundle,
+    build_publication_bundle,
+    result_json_bytes,
+    result_markdown_text,
+)
+from .result_contracts import ScientificCampaignResult
+from .result_synthesis import ScientificCampaignResultSynthesizer
+from .result_validation import validate_k7_result_chain
 from .j7_adapter import FrozenJ7HypothesisEvidenceStage
 from .analysis_identity import canonical_observation_batch_sha256
 from .analysis_contracts import (
@@ -73,7 +83,15 @@ from .identity import campaign_run_namespace, campaign_sha256, canonical_json_by
 from .planning import CampaignPlan, CampaignRunCell, ScientificCampaignPlanner
 
 __all__ = [
-    "FrozenJ7HypothesisEvidenceStage",
+                                    "validate_k7_result_chain",
+"result_markdown_text",
+"result_json_bytes",
+"build_publication_bundle",
+"ScientificPublicationBundle",
+"ScientificCampaignResultSynthesizer",
+"ScientificCampaignResult",
+"PublicationArtifact",
+"FrozenJ7HypothesisEvidenceStage",
     "canonical_observation_batch_sha256",
                                                                                                                                                                                         "validate_k6_report_chain",
 "validate_k6_input_provenance",
