@@ -1,3 +1,17 @@
+﻿from .synthesis_contracts import (
+    CrossDiscoveryKnowledgeSynthesis,
+    CrossDiscoveryRelation,
+    CrossDiscoveryRelationship,
+    CrossDiscoverySynthesisPolicy,
+    DiscoveryKnowledgeRef,
+    SynthesisCluster,
+    SynthesisClusterKind,
+)
+from .synthesis_engine import CrossDiscoverySynthesisEngine
+from .synthesis_validation import (
+    validate_cross_discovery_synthesis,
+    validate_n2_public_api,
+)
 from .contracts import (
     EvidenceRelation,
     ExplanatoryModel,
@@ -20,7 +34,17 @@ from .validation import (
 )
 
 __all__ = [
-    "EvidenceRelation",
+                                            "validate_n2_public_api",
+"validate_cross_discovery_synthesis",
+"SynthesisClusterKind",
+"SynthesisCluster",
+"DiscoveryKnowledgeRef",
+"CrossDiscoverySynthesisPolicy",
+"CrossDiscoverySynthesisEngine",
+"CrossDiscoveryRelationship",
+"CrossDiscoveryRelation",
+"CrossDiscoveryKnowledgeSynthesis",
+"EvidenceRelation",
     "ExplanatoryModel",
     "MechanismRelation",
     "PredictionKind",
