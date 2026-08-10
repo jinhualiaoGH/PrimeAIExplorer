@@ -304,3 +304,51 @@ else:
 
 globals().pop("_name", None)
 del _n13_public_exports
+
+# Phase N14 - Multi-Mission Scientific Governance & Institution-Level Resource Allocation
+from .scientific_institution_contracts import (
+    MissionPortfolioState,
+    ScientificInstitutionState,
+    ScientificInstitutionEventKind,
+    ScientificInstitutionPolicy,
+    ScientificMissionPortfolioEntry,
+    ScientificInstitutionEvent,
+    ScientificInstitutionRecord,
+    ScientificInstitutionMetrics,
+    InstitutionPortfolioAdaptationResult,
+)
+from .scientific_institution_engine import ScientificInstitutionEngine
+from .scientific_institution_validation import (
+    validate_scientific_institution_record,
+    validate_n14_public_api,
+)
+
+_n14_public_exports = (
+    "MissionPortfolioState",
+    "ScientificInstitutionState",
+    "ScientificInstitutionEventKind",
+    "ScientificInstitutionPolicy",
+    "ScientificMissionPortfolioEntry",
+    "ScientificInstitutionEvent",
+    "ScientificInstitutionRecord",
+    "ScientificInstitutionMetrics",
+    "InstitutionPortfolioAdaptationResult",
+    "ScientificInstitutionEngine",
+    "validate_scientific_institution_record",
+    "validate_n14_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(
+            dict.fromkeys(
+                (*__all__, *_n14_public_exports)
+            )
+        )
+    else:
+        for _n14_name in _n14_public_exports:
+            if _n14_name not in __all__:
+                __all__.append(_n14_name)
+
+globals().pop("_n14_name", None)
+del _n14_public_exports
