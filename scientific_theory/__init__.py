@@ -180,3 +180,22 @@ from .experiment_strategy_validation import (
     validate_experiment_strategy_snapshot,
     validate_n8_public_api,
 )
+
+# Phase N9 - Governed Scientific Experiment Execution & Evidence Return
+from .experiment_execution_contracts import (
+    ExperimentExecutionState,
+    EvidenceReturnState,
+    ExperimentExecutionEventKind,
+    ExperimentExecutionPolicy,
+    ExecutionPlan,
+    ObservationRecord,
+    EvidenceReturnEnvelope,
+    ExperimentExecutionEvent,
+    ExperimentExecutionRecord,
+    ExperimentExecutionMetrics,
+)
+from .experiment_execution_engine import ExperimentExecutionEngine
+from .experiment_execution_validation import (
+    validate_experiment_execution_record,
+    validate_n9_public_api,
+)
