@@ -500,3 +500,51 @@ if "__all__" in globals():
 
 globals().pop("_n17_name", None)
 del _n17_public_exports
+
+# Phase N18 - Multi-Federation Scientific Governance & Global Research Portfolio Coordination
+from .global_research_portfolio_contracts import (
+    GlobalPortfolioState,
+    FederationPortfolioState,
+    GlobalPortfolioEventKind,
+    GlobalPortfolioPolicy,
+    ScientificFederationPortfolioEntry,
+    GlobalPortfolioEvent,
+    GlobalResearchPortfolioRecord,
+    GlobalPortfolioMetrics,
+    GlobalPortfolioAdaptationResult,
+)
+from .global_research_portfolio_engine import GlobalResearchPortfolioEngine
+from .global_research_portfolio_validation import (
+    validate_global_research_portfolio_record,
+    validate_n18_public_api,
+)
+
+_n18_public_exports = (
+    "GlobalPortfolioState",
+    "FederationPortfolioState",
+    "GlobalPortfolioEventKind",
+    "GlobalPortfolioPolicy",
+    "ScientificFederationPortfolioEntry",
+    "GlobalPortfolioEvent",
+    "GlobalResearchPortfolioRecord",
+    "GlobalPortfolioMetrics",
+    "GlobalPortfolioAdaptationResult",
+    "GlobalResearchPortfolioEngine",
+    "validate_global_research_portfolio_record",
+    "validate_n18_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(
+            dict.fromkeys(
+                (*__all__, *_n18_public_exports)
+            )
+        )
+    else:
+        for _n18_name in _n18_public_exports:
+            if _n18_name not in __all__:
+                __all__.append(_n18_name)
+
+globals().pop("_n18_name", None)
+del _n18_public_exports
