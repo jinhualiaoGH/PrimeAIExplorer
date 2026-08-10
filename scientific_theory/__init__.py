@@ -163,3 +163,20 @@ from .theory_population_validation import (
     validate_theory_portfolio_snapshot,
     validate_n7_public_api,
 )
+
+# Phase N8 - Autonomous Scientific Experiment Strategy
+from .experiment_strategy_contracts import (
+    ExperimentProposalState,
+    ExperimentStrategyEventKind,
+    ExperimentStrategyPolicy,
+    ExperimentProposal,
+    ExperimentStrategyEvent,
+    ExperimentStrategySnapshot,
+    ExperimentStrategyMetrics,
+    ExperimentSelectionResult,
+)
+from .experiment_strategy_engine import ExperimentStrategyEngine
+from .experiment_strategy_validation import (
+    validate_experiment_strategy_snapshot,
+    validate_n8_public_api,
+)
