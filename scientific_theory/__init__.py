@@ -199,3 +199,23 @@ from .experiment_execution_validation import (
     validate_experiment_execution_record,
     validate_n9_public_api,
 )
+
+# Phase N10 - Autonomous Scientific Campaign Orchestration & Evidence Feedback
+from .campaign_orchestration_contracts import (
+    ScientificCampaignState,
+    CampaignExperimentState,
+    EvidenceFeedbackRoute,
+    ScientificCampaignEventKind,
+    ScientificCampaignPolicy,
+    CampaignExperiment,
+    EvidenceFeedbackRecord,
+    ScientificCampaignEvent,
+    ScientificCampaignRecord,
+    ScientificCampaignMetrics,
+    CampaignAdvanceResult,
+)
+from .campaign_orchestration_engine import ScientificCampaignEngine
+from .campaign_orchestration_validation import (
+    validate_scientific_campaign_record,
+    validate_n10_public_api,
+)
