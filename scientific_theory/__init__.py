@@ -600,3 +600,55 @@ if "__all__" in globals():
 
 globals().pop("_n19_name", None)
 del _n19_public_exports
+
+# Phase N20 - Autonomous Scientific Discovery Loop Integration & Closed-Loop Scientific Orchestration
+from .discovery_loop_contracts import (
+    DiscoveryLoopState,
+    DiscoveryStage,
+    LoopDecisionKind,
+    DiscoveryLoopEventKind,
+    DiscoveryLoopPolicy,
+    DiscoveryStageRecord,
+    LoopDecision,
+    DiscoveryLoopEvent,
+    DiscoveryLoopRecord,
+    DiscoveryLoopMetrics,
+    DiscoveryLoopClosure,
+)
+from .discovery_loop_engine import AutonomousDiscoveryLoopEngine
+from .discovery_loop_validation import (
+    validate_discovery_loop_record,
+    validate_n20_public_api,
+)
+
+_n20_public_exports = (
+    "DiscoveryLoopState",
+    "DiscoveryStage",
+    "LoopDecisionKind",
+    "DiscoveryLoopEventKind",
+    "DiscoveryLoopPolicy",
+    "DiscoveryStageRecord",
+    "LoopDecision",
+    "DiscoveryLoopEvent",
+    "DiscoveryLoopRecord",
+    "DiscoveryLoopMetrics",
+    "DiscoveryLoopClosure",
+    "AutonomousDiscoveryLoopEngine",
+    "validate_discovery_loop_record",
+    "validate_n20_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(
+            dict.fromkeys(
+                (*__all__, *_n20_public_exports)
+            )
+        )
+    else:
+        for _n20_name in _n20_public_exports:
+            if _n20_name not in __all__:
+                __all__.append(_n20_name)
+
+globals().pop("_n20_name", None)
+del _n20_public_exports
