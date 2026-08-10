@@ -219,3 +219,22 @@ from .campaign_orchestration_validation import (
     validate_scientific_campaign_record,
     validate_n10_public_api,
 )
+
+# Phase N11 - Cross-Campaign Scientific Memory & Meta-Learning
+from .scientific_memory_contracts import (
+    ScientificMemoryState,
+    MetaLearningSignalKind,
+    ScientificMemoryEventKind,
+    ScientificMemoryPolicy,
+    CampaignMemoryRecord,
+    MetaLearningSignal,
+    ScientificMemoryEvent,
+    ScientificMemorySnapshot,
+    ScientificMemoryMetrics,
+    MetaStrategyRecommendation,
+)
+from .scientific_memory_engine import ScientificMemoryEngine
+from .scientific_memory_validation import (
+    validate_scientific_memory_snapshot,
+    validate_n11_public_api,
+)
