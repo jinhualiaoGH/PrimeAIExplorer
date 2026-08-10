@@ -146,3 +146,20 @@ from .theory_refinement_engine import TheoryRefinementEngine
 from .theory_refinement_validation import (
     validate_theory_refinement_result,
 )
+
+# Phase N7 - Scientific Theory Portfolio & Population Dynamics
+from .theory_population_contracts import (
+    TheoryPopulationState,
+    TheoryPortfolioEventKind,
+    TheoryPortfolioPolicy,
+    TheoryPortfolioMember,
+    TheoryPortfolioEvent,
+    TheoryPortfolioSnapshot,
+    TheoryPortfolioMetrics,
+    TheoryPortfolioSelectionResult,
+)
+from .theory_population_engine import TheoryPortfolioEngine
+from .theory_population_validation import (
+    validate_theory_portfolio_snapshot,
+    validate_n7_public_api,
+)
