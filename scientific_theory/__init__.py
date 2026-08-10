@@ -448,3 +448,55 @@ if "__all__" in globals():
 
 globals().pop("_n16_name", None)
 del _n16_public_exports
+
+# Phase N17 - Federated Scientific Strategy & Cross-Institution Long-Horizon Adaptation
+from .federated_strategy_contracts import (
+    FederatedStrategyState,
+    FederatedObjectiveState,
+    FederatedAdaptationKind,
+    FederatedStrategyEventKind,
+    FederatedStrategyPolicy,
+    FederatedStrategicObjective,
+    FederatedAdaptationProposal,
+    FederatedStrategyEvent,
+    FederatedStrategyRecord,
+    FederatedStrategyMetrics,
+    FederatedObjectiveAdaptationResult,
+)
+from .federated_strategy_engine import FederatedStrategyEngine
+from .federated_strategy_validation import (
+    validate_federated_strategy_record,
+    validate_n17_public_api,
+)
+
+_n17_public_exports = (
+    "FederatedStrategyState",
+    "FederatedObjectiveState",
+    "FederatedAdaptationKind",
+    "FederatedStrategyEventKind",
+    "FederatedStrategyPolicy",
+    "FederatedStrategicObjective",
+    "FederatedAdaptationProposal",
+    "FederatedStrategyEvent",
+    "FederatedStrategyRecord",
+    "FederatedStrategyMetrics",
+    "FederatedObjectiveAdaptationResult",
+    "FederatedStrategyEngine",
+    "validate_federated_strategy_record",
+    "validate_n17_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(
+            dict.fromkeys(
+                (*__all__, *_n17_public_exports)
+            )
+        )
+    else:
+        for _n17_name in _n17_public_exports:
+            if _n17_name not in __all__:
+                __all__.append(_n17_name)
+
+globals().pop("_n17_name", None)
+del _n17_public_exports
