@@ -400,3 +400,51 @@ if "__all__" in globals():
 
 globals().pop("_n15_name", None)
 del _n15_public_exports
+
+# Phase N16 - Federated Scientific Institution Governance & Cross-Institution Resource Coordination
+from .scientific_federation_contracts import (
+    FederationState,
+    InstitutionMembershipState,
+    FederationEventKind,
+    FederationPolicy,
+    FederatedInstitution,
+    FederationEvent,
+    ScientificFederationRecord,
+    FederationMetrics,
+    FederationAdaptationResult,
+)
+from .scientific_federation_engine import ScientificFederationEngine
+from .scientific_federation_validation import (
+    validate_scientific_federation_record,
+    validate_n16_public_api,
+)
+
+_n16_public_exports = (
+    "FederationState",
+    "InstitutionMembershipState",
+    "FederationEventKind",
+    "FederationPolicy",
+    "FederatedInstitution",
+    "FederationEvent",
+    "ScientificFederationRecord",
+    "FederationMetrics",
+    "FederationAdaptationResult",
+    "ScientificFederationEngine",
+    "validate_scientific_federation_record",
+    "validate_n16_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(
+            dict.fromkeys(
+                (*__all__, *_n16_public_exports)
+            )
+        )
+    else:
+        for _n16_name in _n16_public_exports:
+            if _n16_name not in __all__:
+                __all__.append(_n16_name)
+
+globals().pop("_n16_name", None)
+del _n16_public_exports
