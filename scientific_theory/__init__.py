@@ -1,4 +1,18 @@
-﻿from .theory_competition_contracts import (
+﻿from .theory_lifecycle_contracts import (
+    TheoryLifecycleEvent,
+    TheoryLifecycleEventKind,
+    TheoryLifecyclePolicy,
+    TheoryLifecycleRecord,
+    TheoryLifecycleResult,
+    TheoryLifecycleState,
+    TheoryLifecycleTransition,
+)
+from .theory_lifecycle_engine import TheoryLifecycleEngine
+from .theory_lifecycle_validation import (
+    validate_n6_public_api,
+    validate_theory_lifecycle_record,
+)
+from .theory_competition_contracts import (
     ConsistencyState,
     TheoryCompetitionDisposition,
     TheoryCompetitionPolicy,
@@ -61,7 +75,17 @@ from .validation import (
 )
 
 __all__ = [
-                                                                                                                        "validate_theory_competition_result",
+                                                                                                                                                                "validate_theory_lifecycle_record",
+"validate_n6_public_api",
+"TheoryLifecycleTransition",
+"TheoryLifecycleState",
+"TheoryLifecycleResult",
+"TheoryLifecycleRecord",
+"TheoryLifecyclePolicy",
+"TheoryLifecycleEventKind",
+"TheoryLifecycleEvent",
+"TheoryLifecycleEngine",
+"validate_theory_competition_result",
 "validate_n4_public_api",
 "TheoryConsistencyAssessment",
 "TheoryCompetitionScore",
