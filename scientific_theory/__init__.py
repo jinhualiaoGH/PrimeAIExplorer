@@ -548,3 +548,55 @@ if "__all__" in globals():
 
 globals().pop("_n18_name", None)
 del _n18_public_exports
+
+# Phase N19 - Global Scientific Strategy & Long-Horizon Research Ecosystem Adaptation
+from .global_scientific_strategy_contracts import (
+    GlobalStrategyState,
+    EcosystemObjectiveState,
+    EcosystemAdaptationKind,
+    GlobalStrategyEventKind,
+    GlobalStrategyPolicy,
+    EcosystemStrategicObjective,
+    EcosystemAdaptationProposal,
+    GlobalStrategyEvent,
+    GlobalScientificStrategyRecord,
+    GlobalStrategyMetrics,
+    EcosystemObjectiveAdaptationResult,
+)
+from .global_scientific_strategy_engine import GlobalScientificStrategyEngine
+from .global_scientific_strategy_validation import (
+    validate_global_scientific_strategy_record,
+    validate_n19_public_api,
+)
+
+_n19_public_exports = (
+    "GlobalStrategyState",
+    "EcosystemObjectiveState",
+    "EcosystemAdaptationKind",
+    "GlobalStrategyEventKind",
+    "GlobalStrategyPolicy",
+    "EcosystemStrategicObjective",
+    "EcosystemAdaptationProposal",
+    "GlobalStrategyEvent",
+    "GlobalScientificStrategyRecord",
+    "GlobalStrategyMetrics",
+    "EcosystemObjectiveAdaptationResult",
+    "GlobalScientificStrategyEngine",
+    "validate_global_scientific_strategy_record",
+    "validate_n19_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(
+            dict.fromkeys(
+                (*__all__, *_n19_public_exports)
+            )
+        )
+    else:
+        for _n19_name in _n19_public_exports:
+            if _n19_name not in __all__:
+                __all__.append(_n19_name)
+
+globals().pop("_n19_name", None)
+del _n19_public_exports
