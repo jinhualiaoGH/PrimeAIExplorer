@@ -352,3 +352,51 @@ if "__all__" in globals():
 
 globals().pop("_n14_name", None)
 del _n14_public_exports
+
+# Phase N15 - Autonomous Scientific Institution Strategy & Long-Horizon Institutional Adaptation
+from .institutional_strategy_contracts import (
+    InstitutionalStrategyState,
+    StrategicObjectiveState,
+    InstitutionalAdaptationKind,
+    InstitutionalStrategyEventKind,
+    InstitutionalStrategyPolicy,
+    StrategicObjective,
+    InstitutionalAdaptationProposal,
+    InstitutionalStrategyEvent,
+    InstitutionalStrategyRecord,
+    InstitutionalStrategyMetrics,
+    InstitutionalObjectiveAdaptationResult,
+)
+from .institutional_strategy_engine import InstitutionalStrategyEngine
+from .institutional_strategy_validation import (
+    validate_institutional_strategy_record,
+    validate_n15_public_api,
+)
+
+_n15_public_exports = (
+    "InstitutionalStrategyState",
+    "StrategicObjectiveState",
+    "InstitutionalAdaptationKind",
+    "InstitutionalStrategyEventKind",
+    "InstitutionalStrategyPolicy",
+    "StrategicObjective",
+    "InstitutionalAdaptationProposal",
+    "InstitutionalStrategyEvent",
+    "InstitutionalStrategyRecord",
+    "InstitutionalStrategyMetrics",
+    "InstitutionalObjectiveAdaptationResult",
+    "InstitutionalStrategyEngine",
+    "validate_institutional_strategy_record",
+    "validate_n15_public_api",
+)
+
+if "__all__" in globals():
+    if isinstance(__all__, tuple):
+        __all__ = tuple(dict.fromkeys((*__all__, *_n15_public_exports)))
+    else:
+        for _n15_name in _n15_public_exports:
+            if _n15_name not in __all__:
+                __all__.append(_n15_name)
+
+globals().pop("_n15_name", None)
+del _n15_public_exports
