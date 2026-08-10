@@ -107,3 +107,18 @@ __all__ = [
     "validate_scientific_theory",
     "validate_theory_candidate_set",
 ]
+
+# Phase N5 - automated theory refinement and evolution
+from .theory_refinement_contracts import (
+    TheoryEvolutionRecord,
+    TheoryRefinementDisposition,
+    TheoryRefinementPolicy,
+    TheoryRefinementReason,
+    TheoryRefinementResult,
+    TheoryRefinementTarget,
+    TheoryRevisionCandidate,
+)
+from .theory_refinement_engine import TheoryRefinementEngine
+from .theory_refinement_validation import (
+    validate_theory_refinement_result,
+)
