@@ -238,3 +238,21 @@ from .scientific_memory_validation import (
     validate_scientific_memory_snapshot,
     validate_n11_public_api,
 )
+
+# Phase N12 - Long-Horizon Scientific Program Planning & Research Priority Adaptation
+from .scientific_program_contracts import (
+    ResearchPriorityState,
+    ScientificProgramState,
+    ScientificProgramEventKind,
+    ScientificProgramPolicy,
+    ResearchPriority,
+    ScientificProgramEvent,
+    ScientificProgramRecord,
+    ScientificProgramMetrics,
+    PriorityAdaptationResult,
+)
+from .scientific_program_engine import ScientificProgramEngine
+from .scientific_program_validation import (
+    validate_scientific_program_record,
+    validate_n12_public_api,
+)
