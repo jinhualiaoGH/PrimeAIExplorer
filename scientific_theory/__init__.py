@@ -1,4 +1,4 @@
-﻿from .theory_lifecycle_contracts import (
+from .theory_lifecycle_contracts import (
     TheoryLifecycleEvent,
     TheoryLifecycleEventKind,
     TheoryLifecyclePolicy,
@@ -256,3 +256,51 @@ from .scientific_program_validation import (
     validate_scientific_program_record,
     validate_n12_public_api,
 )
+
+# Phase N13 - Multi-Program Scientific Portfolio Governance & Mission-Level Planning
+from .scientific_mission_contracts import (
+    ProgramPortfolioState,
+    ScientificMissionState,
+    ScientificMissionEventKind,
+    ScientificMissionPolicy,
+    ScientificProgramPortfolioEntry,
+    ScientificMissionEvent,
+    ScientificMissionRecord,
+    ScientificMissionMetrics,
+    MissionPortfolioAdaptationResult,
+)
+from .scientific_mission_engine import ScientificMissionEngine
+from .scientific_mission_validation import (
+    validate_scientific_mission_record,
+    validate_n13_public_api,
+)
+
+# Phase N13 - __all__ public export contract
+_n13_public_exports = (
+    "ProgramPortfolioState",
+    "ScientificMissionState",
+    "ScientificMissionEventKind",
+    "ScientificMissionPolicy",
+    "ScientificProgramPortfolioEntry",
+    "ScientificMissionEvent",
+    "ScientificMissionRecord",
+    "ScientificMissionMetrics",
+    "MissionPortfolioAdaptationResult",
+    "ScientificMissionEngine",
+    "validate_scientific_mission_record",
+    "validate_n13_public_api",
+)
+
+if isinstance(__all__, tuple):
+    __all__ = tuple(
+        dict.fromkeys(
+            (*__all__, *_n13_public_exports)
+        )
+    )
+else:
+    for _name in _n13_public_exports:
+        if _name not in __all__:
+            __all__.append(_name)
+
+globals().pop("_name", None)
+del _n13_public_exports
